@@ -1,0 +1,15 @@
+You: What is the total revenue of Apple?
+Bot: Apple's total revenue in 2025 was $416.2B.
+
+You: What is the profit margin of Microsoft?
+Bot: Microsoft's profit margin in 2025 was 36.1%.
+
+You: What is the debt ratio of Tesla?
+Bot: Tesla's debt ratio (liabilities / assets) in 2025 was 0.40.
+
+You: How has net income changed over the last year for Tesla?
+Bot: Tesla's net income has decreased by $3.3B (46.1%) over the last year, from $7.2B in 2024 to $3.9B in 2025.
+
+You: What is the operating cash flow of Microsoft in 2025?
+Bot: Microsoft's operating cash flow in 2025 was $136.2B.
+
